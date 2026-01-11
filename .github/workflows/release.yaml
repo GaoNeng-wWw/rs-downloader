@@ -48,7 +48,7 @@ jobs:
           version=${GITHUB_REF#refs/tags/}
           
           # 获取二进制名称
-          binary_name=www
+          binary_name=gnw-rs-downloader
           
           # 创建目录
           mkdir -p release
